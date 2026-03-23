@@ -2,9 +2,11 @@
 
 Projeto desenvolvido como parte da trilha de banco de dados em grafos da DIO. O objetivo é demonstrar, na prática, como a modelagem orientada a grafos endereça de forma mais natural e eficiente os padrões de consulta característicos de redes sociais — cenário onde bancos relacionais apresentam degradação de performance e complexidade de query crescente à medida que a profundidade das relações aumenta.
 
+Os dados foram alterados e ajustados durante os três primeiros desafios, reflatindo na última iteração em uma estrutura que se assemelha a uma rede social e suas interações nativas.
+
 ---
 
-## Por que Grafos? A Justificativa Técnica
+## Por que Grafos?
 
 A escolha por um banco de dados orientado a grafos não é estética. Ela reflete uma decisão arquitetural baseada na natureza dos dados e nos padrões de acesso exigidos.
 
